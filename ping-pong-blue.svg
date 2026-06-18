@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" preserveAspectratio="xMinYMin">
+    <rect width="100%" height="100%" fill="#3498db"/>
+<foreignObject class="node" x="0" y="0" width="1200" height="800" style="background-color: black;
+    border-bottom: 1px solid white;  border-top: 1px solid white;">
+  <style>
+    .campo {
+  min-height: 100%;
+  min-width: 100%;
+}
+
+.left-play {
+  position: absolute;
+  width: 11.765px;
+  height: 91.176px;
+  box-sizing: border-box;
+  background-color: rgb(255, 255, 255);
+  transform: translate3d(0px, 0px, 0px);
+  top: 344px;
+  left: 26px;
+}
+
+.right-play {
+  position: absolute;
+  width: 11.765px;
+  height: 91.176px;
+  box-sizing: border-box;
+  background-color: rgb(255, 255, 255);
+  left: 1156px;
+  top: 287px;
+  transform: translate3d(0px, 0px, 0px);
+}
+
+.palla {
+  position: absolute;
+  box-sizing: border-box;
+  background-color: rgb(255, 255, 255);
+  width: 12px;
+  height: 12px;
+  transform-style: preserve-3d;
+  transform: translate3d(0px, 0px, 0px);
+  pointer-events: auto;
+  left: 38px;
+  top: 378px;
+}
+
+@keyframes gwd-gen-vvdkgwdanimation_gwd-keyframes {
+  0% {
+    transform: translate3d(0px, 0px, 0px);
+    animation-timing-function: linear;
+  }
+
+  10% {
+    transform: translate3d(1105.41px, -242.824px, 0px);
+    animation-timing-function: linear;
+  }
+
+  20% {
+    transform: translate3d(3.0588px, -301.647px, 0px);
+    animation-timing-function: linear;
+  }
+
+  30% {
+    transform: translate3d(1107.76px, 125.412px, 0px);
+    animation-timing-function: linear;
+  }
+
+  40% {
+    transform: translate3d(4.2353px, 259.529px, 0px);
+    animation-timing-function: linear;
+  }
+
+  50% {
+    transform: translate3d(1101.88px, -146.353px, 0px);
+    animation-timing-function: linear;
+  }
+
+  60% {
+    transform: translate3d(6.5882px, -216.941px, 0px);
+    animation-timing-function: linear;
+  }
+
+  70% {
+    transform: translate3d(1104.24px, 259.529px, 0px);
+    animation-timing-function: linear;
+  }
+
+  74% {
+    transform: translate3d(643.059px, 298.353px, 0px);
+    animation-timing-function: linear;
+  }
+
+  80% {
+    transform: translate3d(6.5882px, 163.059px, 0px);
+    animation-timing-function: linear;
+  }
+
+  90% {
+    transform: translate3d(1104.24px, -332.235px, 0px);
+    animation-timing-function: linear;
+  }
+
+  92% {
+    transform: translate3d(912.471px, -372.235px, 0px);
+    animation-timing-function: linear;
+  }
+
+  100% {
+    transform: translate3d(1.8824px, -1.6471px, 0px);
+    animation-timing-function: linear;
+  }
+}
+
+.campo .gwd-gen-vvdkgwdanimation {
+  animation: 10s linear 0s infinite normal forwards running gwd-gen-vvdkgwdanimation_gwd-keyframes;
+}
+
+@keyframes gwd-gen-1lmpgwdanimation_gwd-keyframes {
+  0% {
+    transform: translate3d(0px, 0px, 0px);
+    animation-timing-function: linear;
+  }
+
+  10% {
+    transform: translate3d(0px, -199px, 0px);
+    animation-timing-function: linear;
+  }
+
+  30% {
+    transform: translate3d(0px, 183px, 0px);
+    animation-timing-function: linear;
+  }
+
+  50% {
+    transform: translate3d(0px, -107px, 0px);
+    animation-timing-function: linear;
+  }
+
+  70% {
+    transform: translate3d(0px, 303px, 0px);
+    animation-timing-function: linear;
+  }
+
+  90% {
+    transform: translate3d(0px, -257px, 0px);
+    animation-timing-function: linear;
+  }
+
+  100% {
+    transform: translate3d(0px, 0px, 0px);
+    animation-timing-function: linear;
+  }
+}
+
+.campo .gwd-gen-1lmpgwdanimation {
+  animation: 10s linear 0s infinite normal forwards running gwd-gen-1lmpgwdanimation_gwd-keyframes;
+}
+
+@keyframes gwd-gen-14jdgwdanimation_gwd-keyframes {
+  0% {
+    transform: translate3d(0px, 0px, 0px);
+    animation-timing-function: linear;
+  }
+
+  20% {
+    transform: translate3d(0px, -324px, 0px);
+    animation-timing-function: linear;
+  }
+
+  40% {
+    transform: translate3d(0px, 248px, 0px);
+    animation-timing-function: linear;
+  }
+
+  60% {
+    transform: translate3d(0px, -240px, 0px);
+    animation-timing-function: linear;
+  }
+
+  80% {
+    transform: translate3d(0px, 180px, 0px);
+    animation-timing-function: linear;
+  }
+
+  100% {
+    transform: translate3d(0px, 0px, 0px);
+    animation-timing-function: linear;
+  }
+}
+
+.campo .gwd-gen-14jdgwdanimation {
+  animation: 10s linear 0s infinite normal forwards running gwd-gen-14jdgwdanimation_gwd-keyframes;
+}
+  </style>
+<body xmlns="http://www.w3.org/1999/xhtml">
+ <div class="campo" data-gwd-animation-labels="label-1,2000" style="
+    margin-left: auto;
+    margin-right: auto;
+    transform: perspective(1400px) matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
+    transform-style: preserve-3d;
+">
+    <svg data-gwd-shape="rectangle" class="gwd-rect-ez04 left-play gwd-gen-14jdgwdanimation" id="sinistro"></svg>
+    <svg data-gwd-shape="rectangle" class="gwd-rect-el56 right-play gwd-gen-1lmpgwdanimation" id="destro"></svg>
+    <svg data-gwd-shape="rectangle" class="gwd-rect-pejx palla gwd-gen-vvdkgwdanimation" id="palla"></svg>
+    <div class="gwd-animation-event event-1-animation" data-event-name="event-1" data-event-time="8000"></div>
+  </div>
+</body>
+</foreignObject>
+</svg>
